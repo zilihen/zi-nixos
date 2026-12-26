@@ -8,6 +8,21 @@
       /etc/nixos/hardware-configuration.nix
     ];
 
+    # In case I am on my laptop. 
+    services.logind.settings.Login = {
+      HandleLidSwitch = "suspend";
+      HandleLidSwitchExternalPower = "lock";
+      HandleLidSwitchDocked = "ignore";
+      HandlePowerKey = "suspend";
+      HandlePowerKeyLongPress = "poweroff";
+    };
+
+    # enables flakes and nix-command
+    nix.settings.experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
+
     # host-specific packages
     environment.systemPackages = with pkgs; [ 
 
