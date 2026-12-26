@@ -4,8 +4,17 @@ nixpkgs = "nixpkgs"
 [inputs.nixpkgs]
 url = "github:NixOS/nixpkgs/nixos-unstable"
 
-[inputs.den]
-url = "github:denful/den"
-
 [inputs.import-tree]
 url = "github:denful/import-tree"
+
+[inputs.hjem]
+url = "github:feel-co/hjem"
+
+[inputs.with-inputs]
+url = "github:denful/with-inputs"
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+
+[inputs.luciole]
+url = "github:noctalia-dev/luciole"

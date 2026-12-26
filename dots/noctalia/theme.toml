@@ -1,0 +1,11 @@
+[wallpaper]
+enable = true
+fill_mode = "crop"
+
+directory = "~/.config/wallpapers"
+
+[wallpaper.default]
+path = "../wallpapers/purple_night.jpg"
+
+[theme]
+builtin = "Tokyo-Night"

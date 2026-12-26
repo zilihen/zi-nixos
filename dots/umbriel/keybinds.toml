@@ -1,0 +1,124 @@
+[keybinds]
+
+##############################
+#      Launcher/Commands     #
+##############################
+
+"Mod+P" = "spawn foot"
+"Mod+E" = "spawn luciole"
+"Super+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = "spawn noctalia msg panel-toggle control-center"
+"Mod+L" = "spawn noctalia msg session lock"
+"Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+SemiColon" = "window-cycle-primary-extent"
+
+##############################
+#       Mouse Binds          #
+##############################
+
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp" = "window-focus-left"
+"Mod+Ctrl+WheelDown" = "window-focus-right"
+"Mod+Shift+WheelUp" = "column-move-left"
+"Mod+Shift+WheelDown" = "column-move-right"
+"Mod+MouseMiddle" = "layout-scroll-drag"
+
+##############################
+#            Misc            #
+##############################
+
+"Print" = "spawn noctalia msg screenshot-region"
+"Mod+Print" = "spawn noctalia msg annotate"
+
+##############################
+#    Windows Management      #
+##############################
+
+"Mod+Q" = "window-close"
+"Mod+F" = "window-toggle-fullscreen"
+"Mod+M" = "window-toggle-maximize-to-edges"
+"Mod+C" = "window-center"
+"Mod+Ctrl+Space" = "window-toggle-floating"
+"Mod+Tab" = "spawn noctalia msg window-switcher"
+
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+
+"Mod+Equal" = "window-modify-primary-extent 0.02" # Increase the width of the window
+"Mod+Minus" = "window-modify-primary-extent -0.02" # Decrease the width of the window
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent 0.02" # Increase the height of the window
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02" # Decrease the height of the window
+
+"Mod+Ctrl+Left" = "window-move-or-output-left"
+"Mod+Ctrl+Right" = "window-move-or-output-right"
+"Mod+Ctrl+Up" = "window-move-or-output-up"
+"Mod+Ctrl+Down" = "window-move-or-output-down"
+
+
+##############################
+#   Workspace Management     #
+##############################
+
+"Super" = "overview-toggle"
+"Alt+BracketRight" = "workspace-next"
+"Alt+BracketLeft" = "workspace-previous"
+"Mod+1" = "workspace-switch 1 --create "
+"Mod+2" = "workspace-switch 2 --create"
+"Mod+3" = "workspace-switch 3 --create"
+"Mod+4" = "workspace-switch 4 --create"
+"Mod+5" = "workspace-switch 5 --create"
+"Mod+6" = "workspace-switch 6 --create"
+"Mod+7" = "workspace-switch 7 --create"
+"Mod+8" = "workspace-switch 8 --create"
+"Mod+9" = "workspace-switch 9 --create"
+
+"Mod+Ctrl+1" = "window-move-to-workspace-silent 1 --create"
+"Mod+Ctrl+2" = "window-move-to-workspace-silent 2 --create"
+"Mod+Ctrl+3" = "window-move-to-workspace-silent 3 --create"
+"Mod+Ctrl+4" = "window-move-to-workspace-silent 4 --create"
+"Mod+Ctrl+5" = "window-move-to-workspace-silent 5 --create"
+"Mod+Ctrl+6" = "window-move-to-workspace-silent 6 --create"
+"Mod+Ctrl+7" = "window-move-to-workspace-silent 7 --create"
+"Mod+Ctrl+8" = "window-move-to-workspace-silent 8 --create"
+"Mod+Ctrl+9" = "window-move-to-workspace-silent 9 --create"
+
+##############################
+#   Media/Volume Control     #
+##############################
+
+# Volume and brightness control
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Media control
+"XF86AudioPlay" = "spawn noctalia msg media toggle"
+"XF86AudioNext" = "spawn noctalia msg media next"
+"XF86AudioPrev" = "spawn noctalia msg media previous"
+
+
+# Normal control if not using noctalia shell
+
+# Laptop volume and brightness control stuff
+# "XF86AudioRaiseVolume" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"
+# "XF86AudioLowerVolume" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+# "XF86AudioMute" = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+# "XF86AudioMicMute" = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+# "XF86MonBrightnessUp" = "spawn brightnessctl set +5%"
+# "XF86MonBrightnessDown" = "spawn brightnessctl set 5%-"
+
+# Media Control
+# "XF86AudioPlay" = "spawn playerctl play-pause"
+# "XF86AudioNext" = "spawn playerctl next"
+# "XF86AudioPrev" = "spawn playerctl previous"
+
+
+
