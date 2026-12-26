@@ -8,6 +8,5 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     wireplumber.enable = true;
-    jack.enable = true;
   };
 }

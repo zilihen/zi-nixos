@@ -3,8 +3,7 @@
 }:
 let 
   follows = inputs: { 
-    # add overrides here
-    # e.g. den.inputs.nixpkgs = "den-nixpkgs"; where den-nixpkgs is defined in tack pins.toml called [inputs.den-nixpkgs]
+    flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
   };
 
   outputs = inputs: 

@@ -16,7 +16,7 @@ in
 { 
   flake.nixosModules.chen = {...}: { 
     imports = [ 
-      inputs.hjem.nixosModules.default;
+      inputs.hjem.nixosModules.default
     ];
 
     users.users.chen = { 
@@ -34,7 +34,7 @@ in
       user = "chen";
       directory = "/home/chen";
       xdg.config.files = builtins.mapAttrs (name: subpath: {
-        source = "../../dots/${subpath}";
+        source = ../../dots/${subpath};
         clobber = true;
       }) configs;
     };

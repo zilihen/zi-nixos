@@ -14,6 +14,7 @@
     ];
 
     networking.hostName = "zilihen";
+    system.stateVersion = "26.11";
 
     # host specifc program
     programs.git = {
