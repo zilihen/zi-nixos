@@ -4,6 +4,9 @@
 { 
   flake.nixosModules.core = {...}: { 
     imports = [
+      # If importing hardware-configuration.nix directly from this repo. Copy content to a file named _hardware-configuration.nix, then uncomment below
+      # ./system/_hardware-configuration.nix
+      
       # All system imports
       ./system/_audio.nix
       ./system/_boot.nix
