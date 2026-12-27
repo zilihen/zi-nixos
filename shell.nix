@@ -11,7 +11,7 @@ pkgs.mkShell {
 
   shellHook = ''
     echo "======================================================"
-    echo "NixOS development environment ready."
+    echo "NixOS installation environment ready."
     echo "Available: tack, nh, just"
     echo "Flakes support enabled for commands inside this shell."
     echo "======================================================"

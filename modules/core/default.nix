@@ -13,7 +13,7 @@
       ./system/_hardware.nix
       ./system/_locale.nix
       ./system/_networking.nix
-      ./system/_nix.nix
+      ./system/_nh.nix
       ./system/_packages.nix
       ./system/_printing.nix 
       ./system/_security.nix
