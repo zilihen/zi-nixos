@@ -37,10 +37,10 @@ There is a `Justfile` that implement some of the `nh` commands for building, tes
 > All of the command below shows the flakeless approach. If you wish to use the flake approach do `just build-flake` instead of `just build`.
 
 > [!important]
-> My config directly imports `/etc/nixos/hardware-configuration.nix` rather than copying into the repo and importing that way. I do this because I am lazy and each machine have their own unique `hardware-configuration.nix` file anyways.
-> This slightly changes the command for the flake approach since flake expect a `pure` repo where everything is stored inside the repo project where the `flake.nix` file is stored at otherwise it will error. There are two ways to fix this:
-> - Pass in the `--impure` flag if you are using the flake approach (e.g. `just build-flake <host-name> --impure`).
-> - Or you can just copy the content in `/etc/nixos/hardware-configuration.nix` into this repo, just make sure that you name it `_hardware-configuration.nix` with the underscore so `import-tree` ignore it. Without the underscore `import-tree` will attempt to import that as `flake-parts` module to `flake-parts` (since we are using `flake-parts`) and would therefore error out. Ergo, we need to manually import `_hardware-configuration.nix` ourselves with the `imports = [...];`. See [example](https://github.com/zilihen/zi-nixos/blob/main/modules/core/default.nix). 
+> My config directly imports `/etc/nixos/hardware-configuration.nix` rather than copying into the repo and importing that from the repo itself. I do this because I am lazy and each machine have their own unique `hardware-configuration.nix` file anyways.
+> This slightly changes the command for the flake approach since flake expect a `pure` repo where everything is stored inside the repo project that the `flake.nix` file is stored at otherwise it will error. There are two ways to fix this:
+> - Pass in the `--impure` flag if you are using the flake approach (e.g. `just build-flake <host-name> --impure`). Pretty sure this is unrecommended butttttt I really do not care. 
+> - Or you can just copy the content in `/etc/nixos/hardware-configuration.nix` into this repo, just make sure that you name it `_hardware-configuration.nix` with the underscore so `import-tree` ignore it. Without the underscore `import-tree` will attempt to import that as a `flake-parts` module to `flake-parts` (since we are using `flake-parts`) and would therefore error out. Ergo, we need to manually import `_hardware-configuration.nix` ourselves with the `imports = [...];`. See [example](https://github.com/zilihen/zi-nixos/blob/main/modules/core/default.nix). 
 
 For building; build without switching. 
 ```sh 
