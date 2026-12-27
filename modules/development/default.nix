@@ -19,7 +19,5 @@
         gdb
       ];  
     };
-
-    programs.vscode.enable = true;
   };
 }
