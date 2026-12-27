@@ -2,6 +2,7 @@
 
 pkgs.mkShell {
   packages = with pkgs; [
+    git
     tack
     nh
     just
@@ -12,7 +13,7 @@ pkgs.mkShell {
   shellHook = ''
     echo "======================================================"
     echo "NixOS installation environment ready."
-    echo "Available: tack, nh, just"
+    echo "Available: git, tack, nh, just"
     echo "Flakes support enabled for commands inside this shell."
     echo "======================================================"
   '';
