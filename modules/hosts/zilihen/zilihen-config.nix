@@ -25,7 +25,7 @@
 
     # host-specific packages
     environment.systemPackages = with pkgs; [ 
-
+      luciole
     ];
 
     networking.hostName = "zilihen";
