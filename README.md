@@ -42,11 +42,11 @@ There is a `Justfile` that implement some of the `nh` commands for building, tes
 > - Pass in the `--impure` flag if you are using the flake approach (e.g. `just build-flake <host-name> --impure`). Pretty sure this is unrecommended butttttt I really do not care. 
 > - Or you can just copy the content in `/etc/nixos/hardware-configuration.nix` into this repo, just make sure that you name it `_hardware-configuration.nix` with the underscore so `import-tree` ignore it. Without the underscore `import-tree` will attempt to import that as a `flake-parts` module to `flake-parts` (since we are using `flake-parts`) and would therefore error out. However this also means we need to manually import `_hardware-configuration.nix` ourselves with the `imports = [...];`. See [example](https://github.com/zilihen/zi-nixos/blob/main/modules/core/default.nix). 
 
-For building; build without switching. 
+For building; build without switching to config. 
 ```sh 
 just build # build the config for the current host
 just build <host-name> # build the config for the host <host-name> 
-just build <host-name> <flag(s)> # You can also pass flag(s) to them. E.g. just build zilihen --dry performs a dry run of the build for the host zilihen (showing what would happen without actually building it).
+just build <host-name> <flag(s)> # if you wish to pass in certain flag(s) (e.g. just build zilihen --dry performs a dry run of the build for the host zilihen; shows the would be result but does not build it)
 ```
 
 For testing; build and temporary switch to the config but does not put it as the default boot. 
