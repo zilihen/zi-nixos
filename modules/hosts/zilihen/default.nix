@@ -10,9 +10,10 @@
       modules = with self.nixosModules; [
         core
         zilihen-config
+        noctalia
         chen
         gaming
-        development
+        # development
         docker
         shell
         applications

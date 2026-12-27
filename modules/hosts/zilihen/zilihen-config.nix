@@ -44,6 +44,7 @@
 
     services.flatpak.enable = true;
     services.openssh.enable = true;
+    services.netbird.enable = true; 
 
     nixpkgs.config.allowUnfree = true;
   };

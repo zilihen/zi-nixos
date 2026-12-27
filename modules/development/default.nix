@@ -6,10 +6,9 @@
     environment.systemPackages = with pkgs; [
       nixfmt
       jdk25
-      python3
+      # python314
       gcc
       gdb
-      devenv
     ];
 
     programs.nix-ld = {
