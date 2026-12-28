@@ -41,7 +41,8 @@
         }
       ];  
     };
-
+    
+    programs.vscode.enable = true;
     services.flatpak.enable = true;
     services.openssh.enable = true;
     services.netbird.enable = true; 
